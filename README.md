@@ -1,4 +1,4 @@
-##<img width="640" height="360" alt="798ef1abbeb9698014898c99ecd88982" src="https://github.com/user-attachments/assets/9403200f-809f-48b9-a1fa-ef0a2fe5c6bc" />
+<img width="640" height="360" alt="798ef1abbeb9698014898c99ecd88982" src="https://github.com/user-attachments/assets/9403200f-809f-48b9-a1fa-ef0a2fe5c6bc" />
 
 <!--
 **isischankisser/isischankisser** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
